@@ -1,5 +1,10 @@
 # CallRight
 
+## Cortex Integration
+This project is tracked in Jason's knowledge graph. Before major changes:
+- `cortex_context("your task")` — returns cross-project context
+- `cortex_log("product-callright", "what you did")` — log findings for the next agent
+
 ## What is this?
 CallRight is a free guided intake tool that helps homeowners document and analyze HVAC service call issues. Part of the RightSuite product family by Jason Walls.
 
